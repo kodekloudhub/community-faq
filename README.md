@@ -324,6 +324,10 @@ You need to do `Change server` in speedtest, and run tests for each of the possi
 
 Remember, speed is not the issue. Theoretically *five* megabit is more than sufficient as there is no audio or video content in the exams. The killer is *latency*, that is the time it takes the network packets to get from your machine to the exam infrastructure and back again. You can have all the speed in the world, but if there is a one second latency between you and the exam infra then your keypresses will go through at one per second.
 
+What this looks like is:
+
+![internet](./img/internet-diagram.png)
+
 **Proctors**
 
 Please bear in mind that proctors are *non-technical*. They are very unlikely to be able to resolve an issue.
