@@ -1,9 +1,9 @@
 # What is an Operator in Kubernetes?
 
-Basically, it is a workload usually running as a deployment just like all other workloads. More speficially its purpose is to do a job involved in maintaining desired state of the cluster. We can broadly categorize them as...
+Basically, it is a workload usually running as a deployment just like all other workloads. More specifically its purpose is to do a job involved in maintaining desired state of the cluster. We can broadly categorize them as...
 
 * Controller - These operators are responsible for managing cluster resources.
-    * The kube-controller-manager is a collection of such operators all bundled into a single process and is responsible for nearly all the resources that are avaiaible by default in a kubernetes installation, e.g. `Deployment`, `ReplicaSet`, `StatefulSet`, `PersistentVolume` etc.
+    * The kube-controller-manager is a collection of such operators all bundled into a single process and is responsible for nearly all the resources that are available by default in a Kubernetes installation, e.g. `Deployment`, `ReplicaSet`, `StatefulSet`, `PersistentVolume` etc.
     * kubelet contains a controller that directly manages `Pod`
     * Custom Resource controllers have to be installed as a separate deployment along with the Custom Resource Definition(s) they will manage (more on this later).
 * Installer - These operators are used to manage the installation of other software that itself has a complicated installation process, again via the use of Custom Resource Definitions. Prometheus is typically installed this way - when you `kubectl apply` a `Prometheus` resource manifest, then the operator will install and configure an instance of Prometheus automatically.
@@ -12,7 +12,7 @@ Note that for CKAD it is not necessary to know how to create an operator. You wi
 
 ## How do they work?
 
-The software in the operator pods watch for changes to custom resources they manage. When they see a change (one is created, deleted or edited), then they act on the changes to bring the cluster to the state desired by the resource. For example, if you edit `replicas` of a deployment, the deployment controller sees this and updates the replica count in the manifest for the repliacset it controls. The replicaset controller responds to this change by creating or deleting pods as appropriate.
+The software in the operator pods watch for changes to custom resources they manage. When they see a change (one is created, deleted or edited), then they act on the changes to bring the cluster to the state desired by the resource. For example, if you edit `replicas` of a deployment, the deployment controller sees this and updates the replica count in the manifest for the replicaset it controls. The replicaset controller responds to this change by creating or deleting pods as appropriate.
 
 We can simulate how an operator works with a shell script running kubectl commands. A real operator is coded using the Kubernetes API for the programming language of the developer's choice and is doing exactly the same things - getting and applying resources. This script also demonstrates the extreme utility of JSONPath and thus why it is important to learn it.
 

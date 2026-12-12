@@ -34,7 +34,7 @@ d. Once configured correctly, you can test the website using `curl http://stapp0
     sudo -i
     ```
 
-1. Install `ngnix` and `php-fpm`
+1. Install `nginx` and `php-fpm`
 
     ```bash
     dnf install -y nginx

@@ -133,7 +133,7 @@ Ensure that:
 
     ![](../img/ssh-az-vm-pip.png)
 
-    </detals>
+    </details>
 * The VM's NIC is associated with a Network Security Group that permits inbound access on port 22 with source `0.0.0.0/0` and destination `Any`
 
     <details>
@@ -191,7 +191,7 @@ If it doesn't say how you should create the keys, the cloud instance exists and 
 
 ### Creating the keypair yourself
 
-If you are asked to create the keypair in the lab termainal
+If you are asked to create the keypair in the lab terminal
 
 1. Run `ssh-keygen` on the lab terminal. Accept the defaults for where to save it by pressing `ENTER`. This creates `~/.ssh/id_rsa` (private key) and `~/.ssh/id_rsa.pub` (public key)
 1. Connect to the running instance (create it first if the question requires it)

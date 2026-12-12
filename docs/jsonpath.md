@@ -222,7 +222,7 @@ Note that if you put two dots `..` anywhere in a jsonpath query, then what will 
     k get pod test -o jsonpath='{..status}'
     ```
 
-    There is *a lot* of output. Some reults are entire portions of the schema, and others are indiviual properties. Not that useful!
+    There is *a lot* of output. Some results are entire portions of the schema, and others are individual properties. Not that useful!
 
 ## Handling multiple results
 
@@ -525,7 +525,7 @@ Let's break this down
     for p in $(...) ; do ... ; done
     ```
 
-    This will take the results from the JSONPath query executed within `$(...)` one at a time, assigning each result to shell variable `p`, then exeucte the commands between `do` and `done`
+    This will take the results from the JSONPath query executed within `$(...)` one at a time, assigning each result to shell variable `p`, then execute the commands between `do` and `done`
 
 1. The commands to execute
 

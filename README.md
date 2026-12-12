@@ -96,7 +96,7 @@ First and foremost, please be aware of our [Community Guidelines](./docs/code-of
 As of March 1st 2024 we have discontinued use of Slack. Our online forums are now as follows
 
 * [Community Forum](https://community.kodekloud.com/) - Please go here for all technical questions and discussions about our courses. There are sections here related to all courses.
-* Discord Server - For general conversation. Joining instructions for this should be provided in our courses. If you can't find it, please ask in the Community Forum. Click [here](./docs/Discord_Troubleshooting_Guide.md) for troublshooting joining the discord server.
+* Discord Server - For general conversation. Joining instructions for this should be provided in our courses. If you can't find it, please ask in the Community Forum. Click [here](./docs/Discord_Troubleshooting_Guide.md) for troubleshooting joining the discord server.
 
 # KodeKloud Platform
 
@@ -152,7 +152,7 @@ With most of these exams, you have one year from the date of purchase in which t
 
 DO NOT LEAVE IT UNTIL THE LAST MINUTE TO SIT THE EXAM!!!
 
-If you do that, and you have only days remaining before the validity expires, what are you going to do if you fail? You have to appear for the exam *and* the retake if you require it before 365 days is up. What if there are are issues with the exam environment (these are not infrequent) which means that you fail to complete, or even start the exam? You should appear for your first attempt *at least* one month before the expiry in case of issues like this. If your exam is credited back to you due to issues like this, then you still have to do this and the free retake if you require it within the one year period.
+If you do that, and you have only days remaining before the validity expires, what are you going to do if you fail? You have to appear for the exam *and* the retake if you require it before 365 days is up. What if there are issues with the exam environment (these are not infrequent) which means that you fail to complete, or even start the exam? You should appear for your first attempt *at least* one month before the expiry in case of issues like this. If your exam is credited back to you due to issues like this, then you still have to do this and the free retake if you require it within the one year period.
 
 # Exam Environment
 
@@ -245,7 +245,7 @@ Connecting via a corporate network is also not recommended as company firewall p
 
 It is also quite common for corporate networks to decode HTTPS traffic at the company firewall, log it and re-encode it before your machine gets it. PSI software may detect this and refuse to run, as it would enable the exam content to be logged, and therefore leaked.
 
-Bear in mind that the online PSI compatability check that you run in a browser is _not_ a conclusive check of everything. It tests only _basic_ compatibility. It does not check for example, programs that are not allowed to be operational duing the exam.
+Bear in mind that the online PSI compatibility check that you run in a browser is _not_ a conclusive check of everything. It tests only _basic_ compatibility. It does not check for example, programs that are not allowed to be operational during the exam.
 
 See also [launching the exam](https://github.com/fireflycons/tips-for-CKA-CKAD-CKS#launching-the-exam)
 
@@ -340,7 +340,7 @@ For the Linux Foundation online proctored exams, you will receive the result via
 
 If you've been waiting more than 48 hours, raise a [support ticket](https://trainingsupport.linuxfoundation.org/). Be sure to check it's not gone into your junk folder.
 
-EMail domains associated with Linux Foundation are as follows. You can configure your email client to not treat any of these as spam.
+Email domains associated with Linux Foundation are as follows. You can configure your email client to not treat any of these as spam.
 
 * `linuxfoundation.org`
 * `thoughtindustries.com`
@@ -402,7 +402,7 @@ The exam terminals are Linux terminals and follow the rules for Linux terminals.
 * `CTRL+SHIFT+C` to copy using the keyboard
 * `CTRL+SHIFT+V` to paste to the terminal
 
-You need to use `SHIFT` in the terminal window, because the regular CTRL sequences have special meaning to terminals. In GUI applications like mousepad, copy/pate operations are as you would expect.
+You need to use `SHIFT` in the terminal window, because the regular CTRL sequences have special meaning to terminals. In GUI applications like mousepad, copy/paste operations are as you would expect.
 
 ### Can I paste settings for vi, aliases etc from my notepad?
 
@@ -418,7 +418,7 @@ Instead, get used to using tab completion for commands. In Kubernetes exams, ful
 
 > Yes and No
 
-You may install additional packages if they are part of the operating system distribution. What this means is that you may use the Linux package manager to install anything that is available by default on the terminal without the addition of other `apt` (or `yum/dnf` on CentOS terminals) package repos, unless directed by a question to add one. You may not download third party packages using curl, wget, cloning from Github etc. unless directed by a question.
+You may install additional packages if they are part of the operating system distribution. What this means is that you may use the Linux package manager to install anything that is available by default on the terminal without the addition of other `apt` (or `yum/dnf` on CentOS terminals) package repos, unless directed by a question to add one. You may not download third party packages using curl, wget, cloning from GitHub etc. unless directed by a question.
 
 The Linux Foundation also says this, quoted from a question raised on the training support portal
 
@@ -541,7 +541,7 @@ See the [documentation](https://kubernetes.io/docs/concepts/workloads/pods/sidec
 
 ### Where is the VPA documentation?
 
-There wasn't any. There is now! It is [here](https://kubernetes.io/docs/concepts/workloads/autoscaling/vertical-pod-autoscale/). Note that it contains some links that you cannot follow such as to the VPA Github repository.
+There wasn't any. There is now! It is [here](https://kubernetes.io/docs/concepts/workloads/autoscaling/vertical-pod-autoscale/). Note that it contains some links that you cannot follow such as to the VPA GitHub repository.
 
 ### What's the deal with jsonpath and custom-columns?
 
@@ -641,7 +641,7 @@ Either ssh between nodes of a lab, or connecting to EC2 instance, see [this mini
 * [Exam Preparation Checklist](https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/exam-preparation-checklist)
     * [Checklist Items](https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/exam-preparation-checklist#checklist-items)
     * [Name Verification](https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/exam-preparation-checklist#checklist-items)
-    * [Platform Selection](https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/exam-preparation-checklist#checklist-items) - For LFCS you may select CentOS or Ubuntu. Bear in mind that KodeKloud LCFS course is delivered on CentOS, so you should select this option.
+    * [Platform Selection](https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/exam-preparation-checklist#checklist-items) - For LFCS you may select CentOS or Ubuntu. Bear in mind that KodeKloud LFCS course is delivered on CentOS, so you should select this option.
     * [Test Accommodations](https://docs.linuxfoundation.org/tc-docs/certification/lf-handbook2/exam-preparation-checklist#test_accommodations) - For those with disabilities.
 * [Detailed write-up on exam procedure](https://github.com/fireflycons/tips-for-CKA-CKAD-CKS) by Alistair Mackay (KodeKloud)
 * [Video presentation](https://youtu.be/1fSxM0_dtac) on the new exam environment

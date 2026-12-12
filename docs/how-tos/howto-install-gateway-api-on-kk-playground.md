@@ -134,7 +134,7 @@ Here we create a `Gateway` resource that connects our ClusterIP services with th
       namespace: traefik            # This is where Traefik is installed
     spec:
       gatewayClassName: traefik     # Use the gateway class created by traefik deployment (like ingressClass for traditional ingress)
-      listeners:                    # Each entry in this list is knwon as a "section"
+      listeners:                    # Each entry in this list is known as a "section"
       - name: http                  # HTTPRoute uses this name to use this listener
         protocol: HTTP
         port: 8000                  # Port number we configured in values.yaml above

@@ -80,7 +80,7 @@ Now open any new PowerShell window and the changes will be there.
 It would also be nice to run something like this in Windows
 
 ```
-k get secret my-secret -o jsonpath='{.data.seretkey}' | base64 -d
+k get secret my-secret -o jsonpath='{.data.secretkey}' | base64 -d
 ```
 
 ...but Windows doesn't by default have a program called `base64`. Yes you can install Windows ports of Unix-like utilities, but these (like `unxutils`) are not well maintained these days. We can simulate this by adding a "poor man's base64" to our PowerShell shared profile

@@ -7,7 +7,7 @@ Computers are binary systems. They're powered by electricity driving transistor 
 
 Thus computers count in 2's. This is known as the Binary system or Base 2. All values internally in the computer's CPU and memory are binary.
 
-You are all familiar with how we count normally in multiples of 10. This is called Base 10 and your elementary maths will have taught you how to do artihmetic with 1's, 10's, 100's etc. with simple sums like
+You are all familiar with how we count normally in multiples of 10. This is called Base 10 and your elementary maths will have taught you how to do arithmetic with 1's, 10's, 100's etc. with simple sums like
 
 ```text
    HTU

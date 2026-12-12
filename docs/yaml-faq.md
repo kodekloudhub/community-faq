@@ -169,7 +169,7 @@ numericString: "123"            # Quoting this makes it string instead of numeri
 booleanValue: true              # boolean
 booleanString: "true"           # Quoting this makes it string instead of boolean
 listOfStrings:
-  - I do not need quotes because I cannot be misintepreted as not being a string
+  - I do not need quotes because I cannot be misinterpreted as not being a string
   - "* I do need need quotes because I'm not an alias" # See further down in doc
   - 100Mi                       # Doesn't need quotes. The non-numeric characters make it a string
 ```
@@ -283,7 +283,7 @@ Some common errors you'll get from Kubernetes components when your YAML is malfo
       name: nginx     # <- line 56
     ```
 
-    `name` is not an allowed key for `spec`, which is how we've put it. `name` is actually part of a container definition and `containers` is a _list_ of container defintions. Should have been
+    `name` is not an allowed key for `spec`, which is how we've put it. `name` is actually part of a container definition and `containers` is a _list_ of container definitions. Should have been
 
     ```yaml
     spec:
@@ -347,7 +347,7 @@ Some common errors you'll get from Kubernetes components when your YAML is malfo
         dnsPolicy: ClusterFirst  #<- This is indented too far
     ```
 
-    In the example above `dnsPolicy` has been indented to be part of the first container (i.e. `containers[0]`), and as such is an unknown field for a container specification. It should be part of `spec` for the pod itslf.
+    In the example above `dnsPolicy` has been indented to be part of the first container (i.e. `containers[0]`), and as such is an unknown field for a container specification. It should be part of `spec` for the pod itself.
 
 * Could not find expected key
 
@@ -389,7 +389,7 @@ Some common errors you'll get from Kubernetes components when your YAML is malfo
     (json: cannot unmarshal object into Go struct field PodSpec.spec.containers of type []v1.Container)
     ```
 
-    Any unmarshalling error that mentions `type []...` (doesn't matter what comes after `[]`) means that a YAML list was expected but not found. In this particular case, it is telling us `PodSpec.spec.containers`, so it is complaining about the `containers:` section in your pod defintion not being a list. That means you probably did something like
+    Any unmarshalling error that mentions `type []...` (doesn't matter what comes after `[]`) means that a YAML list was expected but not found. In this particular case, it is telling us `PodSpec.spec.containers`, so it is complaining about the `containers:` section in your pod definition not being a list. That means you probably did something like
 
     ```yaml
     spec:

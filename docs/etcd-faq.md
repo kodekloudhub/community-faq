@@ -59,7 +59,7 @@ Note that for *restore* on single `etcd` node clusters such as those found in th
 
 ### --cacert
 
-* This provides the path to the Certificate Authority (CA) certificate. The CA certificate is used to verify the authenticity of the TLS certificate sent to `etcdctl` by the `etcd` server. The server's certificate must be found to be *signed by* the CA certificate. When building a cluster, creating the CA is one of the tasks you need to do. `kubeadm` does it automatically, but to see how it is done manually (outside the scope of CKA exam), see [kubernetes the hard way](https://github.com/mmumshad/kubernetes-the-hard-way).
+* This provides the path to the Certificate Authority (CA) certificate. The CA certificate is used to verify the authenticity of the TLS certificate sent to `etcdctl` by the `etcd` server. The server's certificate must be found to be *signed by* the CA certificate. When building a cluster, creating the CA is one of the tasks you need to do. `kubeadm` does it automatically, but to see how it is done manually (outside the scope of CKA exam), see [Kubernetes the hard way](https://github.com/mmumshad/kubernetes-the-hard-way).
 
 ### --cert
 
@@ -70,7 +70,7 @@ Note that for *restore* on single `etcd` node clusters such as those found in th
 * This is the path to the private key that is used to decrypt data sent to `etcdctl` by the `etcd` server during the authentication steps. The key is _only_ used by the `etcdctl` process. It is never sent to the server.
 
 
-For ease, you will find that normally both `etcdctl` and `etcd` share all three certificates, and these are the ones usually found in `/etc/kubernetes/pki/etcd`, however it is possible to issue `etcdtl` with its own certificate and key which is considered more secure, but that certificate must have been signed by the shared CA certificate.
+For ease, you will find that normally both `etcdctl` and `etcd` share all three certificates, and these are the ones usually found in `/etc/kubernetes/pki/etcd`, however it is possible to issue `etcdctl` with its own certificate and key which is considered more secure, but that certificate must have been signed by the shared CA certificate.
 
 CA certificates are public knowledge. For HTTPS to work, your computer has copies of many well-known CA certificates, such as Comodo, DigiCert, GlobalSign etc. On Windows, these are located in the Trusted Root Certification Authorities section of the Certificate Manager application. When a web server passes its TLS certificate to the browser, it is these CA certificates it looks up to verify the identity of the web server.
 
@@ -202,7 +202,7 @@ If the `etcd` pod does not come back up in a reasonable time, you can [troublesh
 
 ## Clusters with external etcd
 
-This covers both `kubeadm` clusters where `etcd` is *not* running as a pod, and fully manual installations like [kubernetes the hard way](https://github.com/mmumshad/kubernetes-the-hard-way).
+This covers both `kubeadm` clusters where `etcd` is *not* running as a pod, and fully manual installations like [Kubernetes the hard way](https://github.com/mmumshad/kubernetes-the-hard-way).
 
 Some people have suggested that this is how some of the `etcd` questions the exam question bank are set up, as in you have to do it all from some node other than the control node for the target cluster. It requires a bit more work, but it doesn't mean that you will definitely get a question that is this way and not stacked-mode as above!
 
@@ -232,7 +232,7 @@ In the exam, use the `mousepad` application to take notes.
 ### Single etcd process
 
 1. Note down the port number from `--listen-client-urls`. It will be unusual (not impossible) if it is something other than `2379`
-1. Determine the name of the `etcd` service unit. Note that the service unit files end with `.service`. When referring to a service uint with `sysemctl` commands, it is not necessary to type `.service` - it is assumed, therefore less typing!
+1. Determine the name of the `etcd` service unit. Note that the service unit files end with `.service`. When referring to a service unit with `systemctl` commands, it is not necessary to type `.service` - it is assumed, therefore less typing!
 
     ```bash
     systemctl list-unit-files | grep etcd
@@ -429,7 +429,7 @@ A single secret
 kubectl get secrets my_secret -o json | kubectl replace -f -
 ```
 
-In our [kubernetes the hard way](https://github.com/mmumshad/kubernetes-the-hard-way) labs, we enable secret encryption at rest by default.
+In our [Kubernetes the hard way](https://github.com/mmumshad/kubernetes-the-hard-way) labs, we enable secret encryption at rest by default.
 
 
 [Return to main FAQ](../README.md)

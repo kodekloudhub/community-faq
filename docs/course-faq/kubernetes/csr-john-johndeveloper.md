@@ -143,7 +143,7 @@ Now I'll explain how `john.key` and `john.csr` get created in the first place, a
 
 1. Create the private key
 
-    The key is RSA, 2048 bit encrpytion
+    The key is RSA, 2048 bit encryption
 
     ```bash
     openssl genrsa -out john.key 2048

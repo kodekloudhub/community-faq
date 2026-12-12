@@ -27,7 +27,7 @@ You're probably reading this because you've experienced labs that are crashing, 
 
 First off, let's rule out any potential browser issues. If you are new to the labs, this could be the issue. Please read and try out the tips here: https://support.kodekloud.com/troubleshooting-labs. Also browser-related is an error that contains the text
 ```text
-400 Request Header Or Cookie Too LargeThis vieo i
+400 Request Header Or Cookie Too Large
 ```
 If you see this anywhere in the error message, then please see the section about this at the end of this document.
 

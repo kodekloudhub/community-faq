@@ -3,7 +3,7 @@
 The DevOps way to install software on your system should be something that can be run from the command prompt,  scripted and used in automation.
 
 * On Linux, we have the standard package managers like `yum`, `dnf` and `apt`.
-* On MacOS, we have (with a litte extra work to install it) HomeBrew.
+* On MacOS, we have (with a little extra work to install it) HomeBrew.
 * What about Windows?
 
 When we install software, we want it ready to use such that if you are at the command prompt, you can type its name , e.g. `terraform` and expect it to work. Normally for this to happen on Windows, it is necessary to download a setup program which runs as a GUI app and requires you to press buttons and make selections. This is not scriptable.
@@ -23,7 +23,7 @@ Fortunately, there is a package manager for Windows in the vein of MacOS's HomeB
 Note that when installing or upgrading packages, you must begin by opening either Windows CMD or PowerShell via "Run as administrator". Installing software requires admin rights.
 
 1. Search for the package you want by going to https://community.chocolatey.org/packages
-1. Type the name of the software you require, e.g. `terraform` in the seach box
+1. Type the name of the software you require, e.g. `terraform` in the search box
 1. Copy the install command e.g. `choco install terraform`
 1. Paste that to the command prompt and run it.
 1. Close the admin command prompt and open a regular one. You can now run the command, e.g.

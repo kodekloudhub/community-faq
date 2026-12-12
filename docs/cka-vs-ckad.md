@@ -1,6 +1,6 @@
 # CKA vs. CKAD
 
-Many people ask about this. Here we set out what is in each curricumlum and what is common. Where an item is in both CKA and CKAD, the courses normally share the same videos and labs.
+Many people ask about this. Here we set out what is in each curriculum and what is common. Where an item is in both CKA and CKAD, the courses normally share the same videos and labs.
 
 The categories here do not reflect the domains in the actual exam, because the domains are different. A particular concept appears in one domain in CKA and another in CKAD. These categories attempt only to compare the individual concepts more or less at lecture/lab level. The important thing is that you cover all the concepts.
 

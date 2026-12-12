@@ -2,7 +2,7 @@
 
 This mini FAQ pertains to the task unlock logic for KodeKloud Engineer (KKE) tasks. 100 Days challenges (campaign topics) are part of the KKE platform therefore there are some similarities.
 
-There are currenty three campaign topics:
+There are currently three campaign topics:
 * 100 Days of DevOps
 * 100 Days of Cloud
 * 100 Days of ML
