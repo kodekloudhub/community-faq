@@ -10,6 +10,7 @@ First and foremost, please be aware of our [Community Guidelines](./docs/code-of
 * [KodeKloud Platform](#kodekloud-platform)
     * [I have a question about payments or subscriptions](#i-have-a-question-about-payments-or-subscriptions)
     * [I cannot access labs from Udemy](#i-cannot-access-labs-from-udemy)
+    * [Is this course "enough"?](#is-this-course-enough)
 * Sub-FAQs (more detail on specific topics)
     * [Certificate Signing Requests](./docs/certificate-signing-requests.md)
     * [Diagnosing crashed kube-apiserver](./docs/diagnose-crashed-apiserver.md)
