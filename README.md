@@ -101,13 +101,13 @@ As of March 1st 2024 we have discontinued use of Slack. Our online forums are no
 
 This section is related to questions about the use of the KodeKloud platform, and our courses on Udemy
 
-### I have a question about payments or subscriptions
+## I have a question about payments or subscriptions
 
 For all issues related to this, please contact the dedicated team at [support@kodekloud.com](mailto:support@kodekloud.com) from the email address you use to log into the platform if you already have an account, which is important so that the support team can match your email address to your login.
 
 For your own security, issues related to your subscription or payments cannot be discussed on a public forum.
 
-### I cannot access labs from Udemy
+## I cannot access labs from Udemy
 
 In all Udemy courses that come with labs, there is a course slide somewhere near the beginning that instructs you how to enrol in the labs, and also provides a coupon code to use on the payment screen. You do need to first create a free account on https://kodekloud.com/ and you should use the same email address as your Udemy account.
 Please also read https://support.kodekloud.com/udemy-students-unable-to-access-labs.
@@ -128,6 +128,18 @@ You may find the lab instructions and coupon code on the following course slides
 |9	|Linux Foundation Certified Systems Administrator - LFCS|
 
 If you are still having issues, then contact support@kodekloud.com as we cannot resolve subscription issues on public forums like Discord.
+
+## Is this course "enough"?
+
+This question comes up frequently in our forums.
+
+When we design a certification course targeting a particular certification exam (Kubernetes, AWS, Azure, etc., etc.) then we are sure to cover all the material required by the exam at the time the course was written or last updated. There would be little point advertising it as a "certification course" if we knowingly omitted anything, now would there?
+
+For hands-on exams like CKA, CKAD, CKS we provide many mock exams. Whilst the user interface is not the same as the real exam, the level of difficulty is. Be aware that for most of these, you also get access to [killer.sh](./docs/killer-sh.md) once you have paid for the exam at Linux Foundation, and that does have a user interface that is almost the same as the real exam.
+
+For multiple choice certifications, you also have the option of purchasing extra practice questions on Udemy and these are usually reasonably priced, however if you repeat the mock exams for these courses and all the quiz modules within the course multiple times, this should be enough.
+
+Course updates are prioritised on the popularity of a given course. Courses with many subscribers are updated more frequently than those with only a handful. As you may guess, Kubernetes and cloud courses are the most popular.
 
 # Purchasing Exams Operated by Linux Foundation
 
