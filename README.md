@@ -134,7 +134,7 @@ If you are still having issues, then contact support@kodekloud.com as we cannot 
 
 This question comes up frequently in our forums.
 
-When we design a certification course targeting a particular certification exam (Kubernetes, AWS, Azure, etc., etc.) then we are sure to cover all the material required by the exam at the time the course was written or last updated. There would be little point advertising it as a "certification course" if we knowingly omitted anything, now would there?
+When we design a certification course targeting a particular certification exam (Kubernetes, AWS, Azure, etc., etc.) then we are sure to cover all the material required by the exam at the time the course was written or last updated. There would be little point advertising it as a "certification course" if we knowingly omitted anything, now would there? The author of this FAQ passed his first CKA using only KodeKloud material!
 
 For hands-on exams like CKA, CKAD, CKS we provide many mock exams. Whilst the user interface is not the same as the real exam, the level of difficulty is. Be aware that for most of these, you also get access to [killer.sh](./docs/killer-sh.md) once you have paid for the exam at Linux Foundation, and that does have a user interface that is almost the same as the real exam.
 
