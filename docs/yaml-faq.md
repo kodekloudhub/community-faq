@@ -515,7 +515,7 @@ Here we list any bugs in the GoLang YAML parser. By "bugs" we mean deviations fr
 
 ## YAML practice lab
 
-A lecture and practice lab may be found in [this free course](https://kodekloud.com/courses/json-path-quiz/). Note that the lecture is taken from the Ansible course, however all the main concepts of YAML syntax are discussed.
+A lecture and practice lab may be found in [this free course](https://kodekloud.com/courses/json-path-test-free-course). Note that the lecture is taken from the Ansible course, however all the main concepts of YAML syntax are discussed.
 
 ## Advanced features
 

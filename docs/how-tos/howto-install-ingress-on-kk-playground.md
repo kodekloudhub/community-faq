@@ -66,7 +66,7 @@ spec:
 
 To view your ingress once you've deployed an application, you need to select `View Port`, and enter the port number `30080` in the dialog that follows. You will initially get a 404 page, however you must append to the URL in the browser, e.g. `/wear` or `/watch` if you deployed the wear/watch application from CKAD.
 
-![view-port](../img/view-port.jpg)
+![view-port](../../img/view-port.jpg)
 
 ## Viewing the manifest
 

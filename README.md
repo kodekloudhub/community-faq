@@ -54,7 +54,7 @@ First and foremost, please be aware of our [Community Guidelines](./docs/code-of
         * [What does the environment look like?](#what-does-the-environment-look-like)
         * [How is the exam scored?](#how-is-the-exam-scored)
         * [What if I want to dispute my score?](#what-if-i-want-to-dispute-my-score)
-    * [Kubernetes Certifications](#kubernetes-ckackad)
+    * [Kubernetes Certifications](#kubernetes-certifications)
         * [About the Kubernetes exam environments](#about-the-kubernetes-exam-environments)
         * [What are the similarities/differences between CKA and CKAD?](#what-are-the-similaritiesdifferences-between-cka-and-ckad)
         * [How many killer.sh sessions do I get?](#how-many-killersh-sessions-do-i-get)

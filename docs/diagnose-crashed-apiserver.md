@@ -14,7 +14,7 @@ Steps to take
     ```
 
 1.  Determine if the kubelet can even start the API server</br></br>
-    If there is a syntax error in the YAML manifest, then kubelet will not be able to parse it and will eventually complain. Do the following and watch the output for up to 60 seconds. Note that if you have errors in your pod manifest, kubelet will report them exactly the same way using the [same kind of error messages](./yaml-faq.md#dealing-with-errors) that kubectl does!
+    If there is a syntax error in the YAML manifest, then kubelet will not be able to parse it and will eventually complain. Do the following and watch the output for up to 60 seconds. Note that if you have errors in your pod manifest, kubelet will report them exactly the same way using the [same kind of error messages](./yaml-faq.md#dealing-with-errors-kubectl) that kubectl does!
 
     ```
     journalctl -fu kubelet | grep apiserver
@@ -28,7 +28,7 @@ Steps to take
 
     1.  Structure or argument error
 
-        The YAML has been parsed successfully, however you get some cryptic message about something or other. This means that although there's no syntax issues, what you've put in the manifest does not correctly represent the spec for the API server pod, or an argument for something like a volume mount is an invalid path. You need to find and fix this in the manifest file. See also [YAML - Dealing with errors](./yaml-faq.md#dealing-with-errors).
+        The YAML has been parsed successfully, however you get some cryptic message about something or other. This means that although there's no syntax issues, what you've put in the manifest does not correctly represent the spec for the API server pod, or an argument for something like a volume mount is an invalid path. You need to find and fix this in the manifest file. See also [YAML - Dealing with errors](./yaml-faq.md#dealing-with-errors-kubectl).
 
     1. CrashLoopBackOff
 
