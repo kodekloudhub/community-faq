@@ -444,8 +444,8 @@ This applies to all allowed documentation based on the exam you are taking.
 
 ### What does the environment look like?
 
-![Image: The Linux Foundation](./img/LF-Remote-Desktop-070722d.png)
-[Image: The Linux Foundation]
+![Image: The Linux Foundation](./img/LF-Remote-Desktop-151226.png)
+[Image: The Linux Foundation](https://docs.linuxfoundation.org/tc-docs/certification/tips-cka-and-ckad#adjusting-font-and-windows-in-the-examui)
 
 ### How is the exam scored?
 
