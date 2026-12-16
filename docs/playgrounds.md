@@ -124,7 +124,7 @@ You should install all the tools you are going to use first to your laptop, e.g.
 
 ## AWS
 
-When you launch the playground, a credentials screen is presented withe the username and password for the console. Also provided are the `ACCESS KEY ID` and `SECRET ACCESS KEY`. Copy these and create environment variables as below:
+When you launch the playground, a credentials screen is presented wit the username and password for the console. Also provided are the `ACCESS KEY ID` and `SECRET ACCESS KEY`. Copy these and create environment variables as below:
 
 **Linux/macOS**
 
@@ -165,7 +165,7 @@ provider "aws" {
 
 Note that you cannot create new resource groups in the playground. All resources must be deployed to the provided resource group.
 
-Note that all the values below will be different on each invocation of the playground
+When you launch the playground, a credentials screen is presented wit the username and password for the console. Also provided are all the values needed for remote access. Note that all the values below will be different on each invocation of the playground
 
 1. Collect the `AZURE APP ID`, `AZURE TENANT ID` and `AZURE CLIENT SECRET` from the playground start page
 1. Now copy `AZURE RESOURCE GROUP ID` which looks like this
