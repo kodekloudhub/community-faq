@@ -124,26 +124,23 @@ You should install all the tools you are going to use first to your laptop, e.g.
 
 ## AWS
 
-1. Go to `IAM` -> `Users` in the console and select the lab user.
-1. In the security section, go to Access Keys and generate a new access key pair.
-1. Note down the Access Key and Secret Key.
-1. Export these values as environment variables in your laptop's shell
+When you launch the playground, a credentials screen is presented withe the username and password for the console. Also provided are the `ACCESS KEY ID` and `SECRET ACCESS KEY`. Copy these and create environment variables as below:
 
-    **Linux/macOS**
+**Linux/macOS**
 
-    ```bash
-    export AWS_ACCESS_KEY_ID="replace-with-access-key"
-    export AWS_SECRET_ACCESS_KEY="replace-with-access-key"
-    ```
+```bash
+export AWS_ACCESS_KEY_ID="replace-with-access-key-id"
+export AWS_SECRET_ACCESS_KEY="replace-with-secret-access-key"
+```
 
-    **Windows PowerShell**
+**Windows PowerShell**
 
-    ```powershell
-    $env:AWS_ACCESS_KEY_ID="replace-with-access-key"
-    $env:AWS_SECRET_ACCESS_KEY="replace-with-access-key"
-    ```
+```powershell
+$env:AWS_ACCESS_KEY_ID="replace-with-access-key-id"
+$env:AWS_SECRET_ACCESS_KEY="replace-with-secret-access-key"
+```
 
-    Now all tools that talk to AWS e.g. aws cli, terraform AWS provider etc. will use these credentials.
+Now all tools that talk to AWS e.g. aws cli, terraform AWS provider etc. will use these credentials.
 
 Set up the terraform provider like this
 
@@ -168,31 +165,42 @@ provider "aws" {
 
 Note that you cannot create new resource groups in the playground. All resources must be deployed to the provided resource group.
 
-1. Collect the `Application Client ID` and `Client Secret` from the playground start page
-1. From the console home page, go to `Resource Groups`. Copy the resource group name (which usually starts with `kml_rg_main_`)
-1. Go to `Resource Manager` -> `Management Groups` in the console and collect the values for `Management Group` and `Subscription`
+Note that all the values below will be different on each invocation of the playground
+
+1. Collect the `AZURE APP ID`, `AZURE TENANT ID` and `AZURE CLIENT SECRET` from the playground start page
+1. Now copy `AZURE RESOURCE GROUP ID` which looks like this
+
+    ```text
+    /subscriptions/c2ad1f59-f801-4c0a-8fba-3825ea2fca1e/resourceGroups/kml_rg_main-db4ebfb17720
+    ```
+
+    This contains the remaining two values we need
+
+    1. `SUBSCRIPTION ID` which is the `c2ad1f59-f801-4c0a-8fba-3825ea2fca1e` part
+    1. `RESOURCE GROUP` which is the `kml_rg_main-db4ebfb17720`
+
 1. Export these values as environment variables in your laptop's shell
 
     **Linux/macOS**
 
     ```bash
-    export ARM_CLIENT_ID="replace-with-client-id"
-    export ARM_CLIENT_SECRET="replace-with-client-secret"
-    export ARM_TENANT_ID="replace-with-management-group-id"
-    export ARM_SUBSCRIPTION_ID="replace-with-subscription"
-    export RESOURCE_GROUP_NAME="replace-with-resource-group"
-    export TF_VAR_resource_group_name="replace-with-resource-group"
+    export ARM_CLIENT_ID="replace-with-AZURE APP ID"
+    export ARM_CLIENT_SECRET="replace-with-AZURE CLIENT SECRET"
+    export ARM_TENANT_ID="replace-with-AZURE TENANT ID"
+    export ARM_SUBSCRIPTION_ID="replace-with-SUBSCRIPTION ID"
+    export RESOURCE_GROUP_NAME="replace-with-RESOURCE GROUP"
+    export TF_VAR_resource_group_name="$RESOURCE_GROUP_NAME"
     ```
 
     **Windows PowerShell**
 
     ```powershell
-    $env:ARM_CLIENT_ID="replace-with-client-id"
-    $env:ARM_CLIENT_SECRET="replace-with-client-secret"
-    $env:ARM_TENANT_ID="replace-with-management-group-id"
-    $env:ARM_SUBSCRIPTION_ID="replace-with-subscription"
-    $env:RESOURCE_GROUP_NAME="replace-with-resource-group"
-    $env:TF_VAR_resource_group_name="replace-with-resource-group"
+    $env:ARM_CLIENT_ID = "replace-with-AZURE APP ID"
+    $env:ARM_CLIENT_SECRET = "replace-with-AZURE CLIENT SECRETt"
+    $env:ARM_TENANT_ID = "replace-with-AZURE TENANT ID"
+    $env:ARM_SUBSCRIPTION_ID = "replace-with-SUBSCRIPTION ID"
+    $env:RESOURCE_GROUP_NAME = "replace-with-RESOURCE GROUP"
+    $env:TF_VAR_resource_group_name = $env:RESOURCE_GROUP_NAME
     ```
 
 The terraform Azure provider will pick up the `ARM_` variables automatically.
