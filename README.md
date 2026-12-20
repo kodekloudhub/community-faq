@@ -273,11 +273,11 @@ You can practice this in killer.sh before the exam.
     If this says `wayland` then your system is *not supported*!
 
     Beware - some people have had issues getting PSI bridge to run, even on supported distros. This can waste time and cause stress at the start of the exam. Better to use Windows or Mac if you can.
-* Apple silicon Mac (M1/M2/M3 etc) - Sonoma, Sequoia, Tahoe.
+* Apple silicon Mac (M1/M2/M3 etc) - Sequoia, Tahoe, Golden Gate.
 * Intel Mac is no longer supported.
-* Windows - Windows 10, 11 64 bit, all editions.
+* Windows - Windows  11 64 bit.
 
-Please see [PSI Bridge Requirements](https://helpdesk.psionline.com/hc/en-gb/articles/4409608794260--PSI-Bridge-FAQ-System-Requirements) and [Exam System Requirements (Linux Foundation)](https://docs.linuxfoundation.org/tc-docs/certification/faq-cka-ckad-cks#what-are-the-system-requirements-to-take-the-exam)
+Please see [PSI Bridge Requirements](https://www.psiexams.com/en-gb/test-takers/system-requirements/) and [Exam System Requirements (Linux Foundation)](https://docs.linuxfoundation.org/tc-docs/certification/faq-cka-ckad-cks#what-are-the-system-requirements-to-take-the-exam)
 
 The PSI document states a minimum screen resolution of 1368x769, but we *really* would not recommend that. See the section on [monitors](#can-i-use-multiple-monitors) above.
 
